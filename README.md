@@ -1,2 +1,2 @@
 # Name : Shri Prajosh
-# Department : ECE
+# Department : mechatronics
